@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ir.bijack/loadboard",
+  "description": "Search active public freight loads and loadboard halls on Bijack.",
+  "title": "Bijack Loadboard",
+  "version": "0.1.0",
+  "websiteUrl": "https://bijack.ir/loadboard/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.bijack.ir/mcp"
+    }
+  ]
+}
