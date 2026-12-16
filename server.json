@@ -1,10 +1,10 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "ir.bijack/loadboard",
-  "description": "Search active public freight loads and loadboard halls on Bijack.",
+  "description": "Search public freight loads in Iran, check availability and blacklists, and estimate freight fares.",
   "title": "Bijack Loadboard",
-  "version": "0.1.0",
-  "websiteUrl": "https://bijack.ir/loadboard/",
+  "version": "0.5.0",
+  "websiteUrl": "https://bijack.ir/mcp/",
   "remotes": [
     {
       "type": "streamable-http",
